@@ -5,8 +5,7 @@
     var roles = [
         "AI & ML Student",
         "Full Stack Developer",
-        "Python Programmer",
-        "Data Analytics Enthusiast"
+        "Python Programmer"
     ];
     var typingEl = document.getElementById("typing");
     var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
